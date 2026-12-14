@@ -1,5 +1,5 @@
 /* Fases proxy V7.4 (misma lógica de clasificación que V6; cambian las ponderaciones V7.4): traducción fiel de classify_proxy() e inputs_at() del notebook V2.
-   No es DRACO original ni un modelo punto-en-tiempo ALFRED.
+   No es un modelo punto-en-tiempo ALFRED.
    Las fases son mensuales; ver decisionDate y fechas efectivas abajo. */
 (function(g){
 'use strict';
